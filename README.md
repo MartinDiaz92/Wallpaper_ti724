@@ -11,3 +11,7 @@
 
 
 [![TI724-Fin-Ops-Asignacion-Costos-3840x2160-v2-1.png](https://i.postimg.cc/0jXV0wZz/TI724-Fin-Ops-Asignacion-Costos-3840x2160-v2-1.png)](https://postimg.cc/RJf1Mqkm)
+
+
+
+[![Fondo-Diciembre-2026.png](https://i.postimg.cc/brdZghnw/Fondo-Diciembre-2026.png)](https://postimg.cc/SYFQQHVB)
